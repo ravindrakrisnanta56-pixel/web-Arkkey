@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ArkKey, tim kreatif 3D, web, aplikasi, dan game</title>
+<meta name="claude:search" content="Website berbahasa Indonesia untuk ArkKey, tim kreatif di bidang 3D modeling, web design, pengembangan aplikasi, game asset, dan pengembangan game. Berisi layanan, galeri project yang bisa difilter, alur kerja, dan penyusun brief. Warna dominan biru muda.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef8fe;--surface:#fff;--sky:#a9dcf9;--mid:#70c1f1;--deep:#2e8fcb;--ink:#11304a;--soft:#46637a;--line:#c9e4f6;--btn:#11304a;--onbtn:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c2033;--surface:#12304a;--ink:#eaf6fe;--soft:#aac8de;--line:#24486a;--btn:#a9dcf9;--onbtn:#0c2033}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c2033;--surface:#12304a;--ink:#eaf6fe;--soft:#aac8de;--line:#24486a;--btn:#a9dcf9;--onbtn:#0c2033}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{width:min(1120px,100% - 40px);margin:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:1.3rem;color:var(--ink);text-decoration:none}
+.brand svg{width:30px}
+nav{display:flex;gap:22px}
+nav a{color:var(--ink);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:clamp(2.5rem,6.5vw,4.8rem);line-height:1.02;letter-spacing:-.035em;font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;letter-spacing:-.025em;margin-bottom:28px}
+h3{font-size:1.2rem}
+p{color:var(--soft);max-width:60ch}
+section{padding:80px 0}
+.btn{display:inline-block;font:700 1rem "Schibsted Grotesk",sans-serif;background:var(--btn);color:var(--onbtn);border:2px solid var(--btn);border-radius:99px;padding:11px 24px;cursor:pointer;text-decoration:none}
+.btn.o{background:transparent;color:var(--ink)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:64px 0 80px}
+.hero p{margin:22px 0 30px;font-size:1.15rem}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+#mark{width:100%;max-width:420px;margin:auto;overflow:visible}
+#mark [data-d]{transition:transform .25s ease-out;cursor:pointer}
+.ink{fill:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{font:500 .95rem "Schibsted Grotesk",sans-serif;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:10px 18px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--btn);color:var(--onbtn);border-color:var(--btn)}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:32px;background:var(--sky);border-radius:120px 20px 20px 20px;padding:56px}
+.panel,.panel p,.panel li{color:#11304a}
+.panel ul{padding-left:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{border:0;background:none;padding:0;text-align:left;font:inherit;color:inherit;cursor:zoom-in}
+.ph{aspect-ratio:4/3;border-radius:80px 12px 12px 12px;background:var(--surface);border:2px dashed var(--mid);display:grid;place-items:center;overflow:hidden;color:var(--soft);text-align:center;padding:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.card strong{display:block;margin-top:10px}
+.card small{color:var(--soft)}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+ol li{border-top:4px solid var(--mid);padding-top:16px}
+.brief{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+label{display:block;font-weight:700;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:16px}
+dialog{width:min(900px,92vw);border:0;border-radius:20px;background:var(--surface);color:var(--ink);padding:20px}
+dialog::backdrop{background:rgba(9,28,45,.8)}
+dialog .ph{margin-bottom:14px;border-radius:12px}
+dialog img{object-fit:contain}
+footer{border-top:1px solid var(--line);padding:32px 0}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--ink)}
+@media(max-width:760px){nav{display:none}.hero,.panel,.brief{grid-template-columns:1fr}.panel{padding:40px 24px;border-radius:70px 16px 16px 16px}ol{grid-template-columns:1fr}section{padding:56px 0}#mark{max-width:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#mark [data-d]{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="#atas"><svg viewBox="456 336 528 521" aria-hidden="true"><use href="#logo"/></svg>ArkKey</a>
+<nav><a href="#layanan">Layanan</a><a href="#project">Project</a><a href="#alur">Alur kerja</a></nav>
+<a class="btn" href="#brief">Mulai project</a>
+</div></header>
+
+<main id="atas">
+<div class="w hero">
+<div>
+<h1>Dari model 3D sampai game yang bisa dimainkan.</h1>
+<p>ArkKey adalah tim kreatif untuk 3D modeling, web design, pengembangan aplikasi, game asset, dan pengembangan game.</p>
+<div class="acts"><a class="btn" href="#project">Lihat project</a><a class="btn o" href="#brief">Susun brief</a></div>
+</div>
+<svg id="mark" viewBox="456 336 528 521" role="img" aria-label="Logo ArkKey. Setiap bagian mewakili satu layanan.">
+<g id="logo">
+<path data-d="14" data-s="0" fill="#70c1f1" d="M456 857V600C456 455 575 337 720 337V477C652 477 596 532 596 600V857Z"/>
+<path data-d="-8" data-s="1" class="ink" d="M736 337h92v520h-92z"/>
+<path data-d="24" data-s="2" fill="#2e8fcb" d="M984 337v112c0 77-63 140-140 140V476c0-77 63-139 140-139Z"/>
+<path data-d="34" data-s="3" fill="#a9dcf9" d="M844 605c77 0 140 62 140 140v112c-77 0-140-63-140-140Z"/>
+</g>
+</svg>
+</div>
+
+<section id="layanan"><div class="w">
+<h2>Yang kami kerjakan</h2>
+<div class="tabs" id="stabs"></div>
+<div class="panel" aria-live="polite"><div><h3 id="st"></h3><p id="sd"></p></div><ul id="sl"></ul></div>
+</div></section>
+
+<section id="project"><div class="w">
+<h2>Project kami</h2>
+<div class="tabs" id="ftabs"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="alur"><div class="w">
+<h2>Alur kerja</h2>
+<ol>
+<li><h3>Brief</h3><p>Ceritakan kebutuhan, referensi, dan tenggat waktumu.</p></li>
+<li><h3>Konsep</h3><p>Kami buat sketsa atau draf awal untuk disepakati.</p></li>
+<li><h3>Produksi</h3><p>Pengerjaan berjalan, kamu melihat progres dan memberi masukan.</p></li>
+<li><h3>Serah terima</h3><p>File akhir dikirim setelah dicek bersama.</p></li>
+</ol>
+</div></section>
+
+<section id="brief"><div class="w brief">
+<div><h2>Punya ide? Ceritakan ke kami.</h2><p>Isi formulir ini, lalu kirim ke tim kami.</p></div>
+<form id="form">
+<label for="n">Nama</label><input id="n" name="nama" autocomplete="name" required>
+<label for="k">Email atau nomor WhatsApp</label><input id="k" name="kontak" required>
+<label for="j">Jenis project</label><select id="j" name="jenis"></select>
+<label for="c">Ceritakan project-mu</label><textarea id="c" name="pesan" rows="4" required></textarea>
+<button class="btn" id="send">Kirim brief</button>
+<p id="msg" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="w"><strong>ArkKey</strong><a href="https://www.instagram.com/arkkey_cre/" target="_blank" rel="noopener">Instagram @arkkey_cre</a></div></footer>
+
+<dialog id="dlg"><div class="ph" id="dp"></div><h3 id="dt"></h3><p id="dd"></p><form method="dialog"><button class="btn">Tutup</button></form></dialog>
+
+<script>
+/* ===== GANTI BAGIAN INI DENGAN PROJECT ASLI =====
+   foto: isi dengan alamat gambar, contoh "foto/robot.jpg" atau data:image/... */
+const PROJECT=[
+ {judul:"Isometrics Garasi 3D",kat:"3D modeling",foto:"3d isometics.jpeg",ket:"3D model isometric garasi untuk ilustrasi."},
+ {judul:"3D Model isometrics kamar nyaman",kat:"3D modeling",foto:"Screenshot 2026-11-11 144557.png",ket:"3D model kamar nyaman dengan gaya isometric."},
+ {judul:"Pixel Boy SMA",kat:"Game asset",foto:"pixel sma boy.jpeg",ket:"Asset pixel Anak SMA."},
+ {judul:"Website pendaftaran Bimbel Permata",kat:"Web design",foto:"Screenshot 2026-12-29 211812.png",ket:"Design web interaktif untuk pendaftaran bimbel."},
+ {judul:"Arunika A day to remember",kat:"Game developer",foto:"WhatsApp Image 2026-11-24 at 20.38.08.jpeg",ket:"Game colaborasi tentang kehidupan sekolah."},
+ {judul:"Petualangan Nusantara",kat:"Game developer",foto:"game project.png",ket:"Game kolaborasi tentang petualangan di Nusantara."},
+ {judul:"Aplikasi manajemen administrasi",kat:"Aplikasi",foto:"WhatsApp Image 2026-12-30 at 21.42.32.jpeg",ket:"Aplikasi ini di buat untuk mengatasi masalah dan mempermudah pekerjaan admin bimbel, dengan di lengkapi beberapa core feature yang membantu."}
+];
+const LAYANAN=[
+ ["3D modeling","Model 3D untuk game, animasi, atau visualisasi produk.",["Karakter dan properti","Lingkungan dan bangunan"]],
+ ["Web design","Desain website yang rapi dan nyaman di ponsel maupun laptop.",["Landing page","Website portofolio dan profil usaha","Desain UI"]],
+ ["Aplikasi","Membangun aplikasi yang sesuai kebutuhan pengguna dan mudah digunakan.",["Aplikasi mobile","Aplikasi desktop","Prototipe dan MVP"]],
+ ["Game asset","Aset siap pakai dengan gaya yang konsisten di seluruh game.",["Sprite dan ikon","Model low-poly","Elemen UI game"]],
+ ["Game developer","Membangun game dari prototipe sampai bisa dimainkan.",["Prototipe gameplay","Desain level","Pengujian dan perbaikan"]]
+];
+const $=id=>document.getElementById(id);
+const el=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e};
+function tabs(box,names,fn){names.forEach((n,i)=>{const b=el("button",n);b.type="button";b.setAttribute("aria-pressed",!i);b.onclick=()=>{[...box.children].forEach(x=>x.setAttribute("aria-pressed",x===b));fn(i)};box.append(b)})}
+function layanan(i){const[t,d,l]=LAYANAN[i];$("st").textContent=t;$("sd").textContent=d;$("sl").replaceChildren(...l.map(x=>el("li",x)))}
+tabs($("stabs"),LAYANAN.map(x=>x[0]),layanan);layanan(0);
+function isi(box,p){if(p.foto){const g=el("img");g.src=p.foto;g.alt=p.judul;g.loading="lazy";box.replaceChildren(g)}else box.textContent="Slot foto project"}
+function galeri(kat){$("grid").replaceChildren(...PROJECT.filter(p=>!kat||p.kat===kat).map(p=>{const c=el("button");c.className="card";c.type="button";const f=el("div");f.className="ph";isi(f,p);c.append(f,el("strong",p.judul),el("small",p.kat));c.onclick=()=>{isi($("dp"),p);$("dt").textContent=p.judul;$("dd").textContent=p.ket;$("dlg").showModal()};return c}))}
+const KAT=["Semua",...LAYANAN.map(x=>x[0])];
+tabs($("ftabs"),KAT,i=>galeri(i?KAT[i]:""));galeri("");
+LAYANAN.forEach(x=>$("j").append(el("option",x[0])));
+const mark=$("mark"),parts=mark.querySelectorAll("[data-d]");
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ addEventListener("pointermove",e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;parts.forEach(p=>p.style.transform=`translate(${x*p.dataset.d}px,${y*p.dataset.d}px)`)})}
+parts.forEach(p=>p.addEventListener("click",()=>{$("stabs").children[p.dataset.s].click();$("layanan").scrollIntoView()}));
+
+const FORM={
+ formspree:"https://formspree.io/f/mdezbboy"
+};
+$("form").onsubmit=async e=>{
+ e.preventDefault();
+ const f=e.target,data=new FormData(f),g=FORM.google,say=t=>$("msg").textContent=t;
+ if(!FORM.formspree&&!g.url)return say("Formulir belum tersambung, jadi brief belum terkirim.");
+ $("send").disabled=true;say("Mengirim...");
+ try{
+  if(FORM.formspree){
+   const r=await fetch(FORM.formspree,{method:"POST",body:data,headers:{Accept:"application/json"}});
+   if(!r.ok)throw new Error();
+  }else{
+   const body=new URLSearchParams();
+   for(const[key,value]of data)body.append(g[key],value);
+   await fetch(g.url,{method:"POST",mode:"no-cors",body});
+  }
+  f.reset();say("Brief terkirim. Terima kasih.");
+ }catch{say("Brief gagal terkirim. Periksa koneksi, lalu coba kirim lagi.")}
+ $("send").disabled=false;
+};
+</script>
+</body>
+</html>
